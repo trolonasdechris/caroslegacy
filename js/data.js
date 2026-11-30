@@ -54,7 +54,16 @@ Agradezco tanto el haberte conocido porque junto contigo llegaron más personas 
 No he leído Alas de sangre pero sé que te encanta, así que me tomé el tiempo de investigar un poquito sobre ese mundo, y por lo que descubrí, si hay algo que mereces este año, es que un dragón te elija sin dudarlo, que tu vínculo con las personas que amas sea tan fuerte como el de un jinete con su dragón, que superes cualquier Trilla que se te presente y que la vida te regale muchas más victorias que batallas. Y, por supuesto, que nunca te falte ese compañero de aventuras que tienes a tu lado, que te quiere muchísimo y que hace equipo contigo en esta historia llamada vida ( aunque me extorsionen de una manera increíble nonono ).
 Que este nuevo capítulo de tu historia esté lleno de magia, amor, aventuras y muchas razones para sonreír. Que nunca nos falte tu risa Coraline, que hace brillar todo lo que hay alrededor tqmm! 
 Disfruta muchísimo tu día hoy y siempreeee! 🎂 🐉`},
+   {de:"Vale",texto:"Feliz cumple Carooo! Espero que pases un día hermoso y que este nuevo año venga lleno de cosas lindas para vos. Tenés una esencia hermosa y un carisma único, de esos que no pasan desapercibidos. Ojalá se te cumplan muchos de tus deseos y que tengas un año lleno de momentos lindos y muchas alegrías. Te deseo lo mejor siempre, disfrutá mucho tu díaa. Abrazotee 💛"},
+   {de:"Belu",texto:`CARITOOOOO 
+Feliiiizz Cumpleaños Carito, espero y te la pases increible hoy y siempre, te deseo lo mejor del mundo y mucha mucha felicidad, que estes acompaada por todos y todas las personas que te quieren y quieres.
+Eres una niña increible, con una luz y un corazon muy lindoo, de todo corazon muchas felicidades, y mis mejores deseos tqm carito🤍🎉`},
+   {de:"Yane",texto:`Caritoooooo 🗣️ odiiis odiiis, antes que nada quería desearte muy felii cumpleaños 🐥🎊 no nos conocemos demasiado pero con el tiempo que llevo conociéndote me basta para saber que eres una personita muy linda carito 🫰🏻💕 no somos muy cercanas... pero si algún día necesitas a una sonsa aquí andare <3 
+Feliii día carito, espero la pases muy bien con tus amigos y familiares ✨🫂`},
+   {de:"Ro",texto:"Feliz cumple Carito, espero que tengas un día hermoso, rodeada de mucho amor, que nunca te falten motivos para sonreír y que sigas disfrutando de cada momento como la hermosa persona que sos, te deseo una vida llena de cosas bonitas y muchos sueños cumplidos. Te quiero mucho ✨ Gracias por esta amistad tan linda que ha surgido en estos años, sabes que para lo que necesites voy a estar, asi no tengamos mucha comunicación mi ausencia no define mi presencia como amistad🫶🏼  te mando un abrazo a distancia 🫂"},
+   {de:"J.",tipo:"video",src:"assets/videos/SaludoJ.mp4"},
 ],
+
 
 mensajeJunto:"Y bueno Caro, no podía faltar un pequeño recopilatorio de tantos momentos que hemos compartido contigo. Entre risas, ocurrencias y recuerdos que guardamos con muchísimo cariño, quisimos juntar un pedacito de todo lo vivido. Gracias por cada momento y por todas las anécdotas que todavía nos quedan por contar. Esperamos que al verlo sonrías tanto como nosotras al recordar cada uno de estos momentos. ",
 video:{poster:"",src:""}, // ej: src:"assets/videos/recap.mp4", poster:"assets/images/portada.jpg"
@@ -66,22 +75,14 @@ cronicas:{
    src:"assets/dragon/dragon-volando.png", // ← PNG del dragón (vista cenital, fondo transparente). Cámbialo aquí si usas otro archivo.
    alt:"Un dragón sobrevuela las crónicas"},
   sorpresa:{
-   dibujo:"assets/dibujo/dibujo-caro.png", // ← DIBUJO ORIGINAL de tu amiga: guarda el archivo con este nombre o cambia la ruta (png, jpg, webp…).
+   dibujo:"assets/dibujo/DibujoYane.jpeg", 
    provisional:"assets/dibujo/provisional.svg", // Se muestra SOLO si el archivo anterior no existe todavía.
    alt:"Dibujo hecho para Caro por una de sus amigas",
-   autora:"", // opcional: pon el nombre de quien lo dibujó, ej. "Dibujo de Fab". Vacío = no se muestra.
+   autora:"— Con cariño, Yane.", // opcional: pon el nombre de quien lo dibujó, ej. "Dibujo de Fab". Vacío = no se muestra.
    rotulo:"Hallazgo en las crónicas",
    titulo:"Un dragón guardaba esto para ti",
-   texto:"Entre tantos tesoros que podría proteger un dragón de Basgiath, este tiene uno muy especial reservado para ti: un dibujo que Yane hizo con mucho cariño como parte de este pequeño regalo. Queríamos que tuvieras algo único, hecho especialmente para ti, que pudieras guardar y volver a ver siempre que quieras. Porque hay recuerdos que se escriben, otros que se cuentan y algunos que merecen convertirse en arte.",
+   texto:"Entre tantos tesoros que podría proteger un dragón de Basgiath, este tiene uno muy especial reservado para ti: un pequeño detalle que Yane preparó con muchísimo cariño como parte de este regalo. Esperamos que te guste y que lo guardes con mucho cariño. 🐉✨",
    cerrar:"Volver a las crónicas"}},
- // CÁPSULA DEL TIEMPO (la guarda el dragón Chimuelo)
- capsula:{
-  dialogo:"Alto, jinete. Has dado con una cámara sellada del Archivo de Basgiath. Aquí se guarda algo que tres compañeras prepararon especialmente para ti.",
-  carta:"[EJEMPLO] Carta secreta de las tres.",
-  deseos:["[EJEMPLO] Deseo de Amiga 1","[EJEMPLO] Deseo de Amiga 2","[EJEMPLO] Deseo de Amiga 3"],
-  futuro:"[EJEMPLO] Mensaje sobre las aventuras que nos quedan.",
-  media:"", // video o audio sorpresa opcional: "assets/videos/sorpresa.mp4"
-  cierre:"Esto no es el final de nuestra historia. Todavía nos quedan muchísimas aventuras por vivir juntas."},
  // ZORRITO: frases editables. Los apodos van aquí como bromas.
  zorro:{
   clics:["¡Hola, Caro! 🦊","¡Hop! 🦊","¡Tiesona! 🦊","¡Hola, pelona! 🦊","¡Hola, Calienta Pizzas! 🦊","¡Hola, Carito! 🦊","¡Hola, Carito! 🦊","¡Hola, Carito! 🦊"],

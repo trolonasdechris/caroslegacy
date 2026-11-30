@@ -197,6 +197,27 @@ button{font-family:inherit}:focus-visible{outline:2px solid var(--gold);outline-
 .reader{position:relative;max-width:720px;margin:0 auto;padding:30px clamp(20px,5vw,50px) 38px;transform:rotate(-.4deg);animation:op .6s cubic-bezier(.2,.9,.2,1);box-shadow:0 30px 60px #000c,inset 0 0 70px #6a4a1a99}
 .rtop{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:18px}.rcnt{font:700 .95rem 'Cormorant Garamond';letter-spacing:.2em;color:var(--burg)}
 .reader .kick{color:var(--burg)}.reader h3{font:400 clamp(2rem,5vw,3rem)/1 'Bebas Neue';margin:0 0 14px;letter-spacing:.04em;outline:0}
+/* Video dentro del registro de mensajes */
+.msg-video{
+  width:100%;
+  max-width:560px;
+  margin:24px auto;
+  padding:10px;
+  border:1px solid var(--bronze);
+  outline:1px solid #c0944066;
+  outline-offset:4px;
+  background:#17100c;
+  box-shadow:0 12px 28px #0008;
+}
+
+.msg-video video{
+  display:block;
+  width:100%;
+  max-height:480px;
+  aspect-ratio:16/9;
+  object-fit:contain;
+  background:#080605;
+}
 /* VI · Último capítulo */
 .final{--pb:clamp(100px,9.5vw,180px);--pb0:320px;background:#0b0907;overflow:hidden;isolation:isolate;padding-bottom:var(--pb)}
 .fcontent{position:relative;max-width:1000px;margin:0 auto}

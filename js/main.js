@@ -49,12 +49,43 @@ $('#spotify').innerHTML=url?`<a class="spbtn" href="${url}" target="_blank" rel=
  const count=()=>`Sellos rotos: ${read.size} de ${M.length}`;
  grid.innerHTML=`<div class="sv-list">${M.map((m,i)=>`<button class="sv ${tone[i%3]}" data-m="${i}" style="--rt:${[-2.2,1.6,-1,2.4,-1.8][i%5]}deg" aria-label="Mensaje sellado N.º ${pad(i+1)}. Remitente oculto"><i class="sf"></i><span class="seal"><b></b><b></b><svg viewBox="${glyph[i%3]==='drg'?'0 0 360 300':'0 0 24 24'}"><use href="#${glyph[i%3]}"/></svg></span><i class="sl"></i><span class="stg"><small>N.º ${pad(i+1)}</small><b>Sellado</b></span></button>`).join('')}</div><p class="cnt" id="msgCnt">${count()}</p>`;
  const tile=i=>grid.querySelector(`[data-m="${i}"]`);
- function showReader(i){const m=M[i];rd.innerHTML=`<article class="reader parch"><p class="kick">Registro de mensajes · N.º ${pad(i+1)}</p><h3 tabindex="-1">De: ${m.de}</h3>${paper(m.texto,'#5e1020')}<button class="btn" data-back>Volver a todos los mensajes</button></article>`;
-  grid.hidden=true;rd.hidden=false;rd.dataset.i=i;
-  const t=tile(i);t.classList.add('read');t.querySelector('.stg').innerHTML=`<small>Leído · N.º ${pad(i+1)}</small><b>${m.de}</b>`;t.setAttribute('aria-label',`Mensaje N.º ${pad(i+1)} de ${m.de}, ya leído`);read.add(i);$('#msgCnt').textContent=count();
+ function showReader(i){
+  const m=M[i];
+
+  const contenido = m.tipo === "video"
+    ? `<div class="msg-video">
+         <video controls playsinline preload="metadata" ${m.poster ? `poster="${m.poster}"` : ""}>
+           <source src="${m.src}" type="video/mp4">
+           Tu navegador no puede reproducir este video.
+         </video>
+       </div>`
+    : paper(m.texto,'#5e1020');
+
+  rd.innerHTML=`<article class="reader parch">
+    <p class="kick">Registro de mensajes · N.º ${pad(i+1)}</p>
+    <h3 tabindex="-1">De: ${m.de}</h3>
+    ${contenido}
+    <button class="btn" data-back>Volver a todos los mensajes</button>
+  </article>`;
+
+  grid.hidden=true;
+  rd.hidden=false;
+  rd.dataset.i=i;
+
+  const t=tile(i);
+  t.classList.add('read');
+  t.querySelector('.stg').innerHTML=`<small>Leído · N.º ${pad(i+1)}</small><b>${m.de}</b>`;
+  t.setAttribute('aria-label',`Mensaje N.º ${pad(i+1)} de ${m.de}, ya leído`);
+  read.add(i);
+  $('#msgCnt').textContent=count();
+
   rd.querySelector('h3').focus({preventScroll:true});
-  const top=box.getBoundingClientRect().top+scrollY-110;if(scrollY>top||top-scrollY>innerHeight*.6)scrollTo({top,behavior:rm?'auto':'smooth'});
-  say('¡Otro mensaje para ti! 💌')}
+  const top=box.getBoundingClientRect().top+scrollY-110;
+  if(scrollY>top||top-scrollY>innerHeight*.6)
+    scrollTo({top,behavior:rm?'auto':'smooth'});
+
+  say('¡Otro mensaje para ti! 💌');
+ }
  function back(){const i=+rd.dataset.i;rd.hidden=true;rd.innerHTML='';grid.hidden=false;const t=tile(i);if(t){t.focus({preventScroll:true});const y=t.getBoundingClientRect();if(y.top<90||y.bottom>innerHeight)t.scrollIntoView({block:'center',behavior:rm?'auto':'smooth'})}}
  grid.addEventListener('click',e=>{const b=e.target.closest('.sv');if(!b||b.classList.contains('opening'))return;const i=+b.dataset.m;
   if(b.classList.contains('read')||rm)return showReader(i);
