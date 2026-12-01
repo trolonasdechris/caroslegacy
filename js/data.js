@@ -83,6 +83,8 @@ Eres una niña increible, con una luz y un corazon muy lindoo, de todo corazon m
    {de:"Yane",texto:`Caritoooooo 🗣️ odiiis odiiis, antes que nada quería desearte muy felii cumpleaños 🐥🎊 no nos conocemos demasiado pero con el tiempo que llevo conociéndote me basta para saber que eres una personita muy linda carito 🫰🏻💕 no somos muy cercanas... pero si algún día necesitas a una sonsa aquí andare <3 
 Feliii día carito, espero la pases muy bien con tus amigos y familiares ✨🫂`},
    {de:"Ro",texto:"Feliz cumple Carito, espero que tengas un día hermoso, rodeada de mucho amor, que nunca te falten motivos para sonreír y que sigas disfrutando de cada momento como la hermosa persona que sos, te deseo una vida llena de cosas bonitas y muchos sueños cumplidos. Te quiero mucho ✨ Gracias por esta amistad tan linda que ha surgido en estos años, sabes que para lo que necesites voy a estar, asi no tengamos mucha comunicación mi ausencia no define mi presencia como amistad🫶🏼  te mando un abrazo a distancia 🫂"},
+   {de:"Danita", texto:`Caritooo feliz cumpleaños 🥳💗 Espero que hoy tengas un día muy bonito, lleno de alegría y de momentos especiales. Aunque no hablemos mucho considero que eres una gran amiga y te deseo de corazón que te pasen cosas muy lindas. Que este nuevo año de vida esté lleno de felicidad, amor y muchas bendiciones.
+Disfruta mucho tu día🎂✨`},
    {de:"J.",tipo:"video",src:"assets/videos/SaludoJ.mp4"},
 ],
 

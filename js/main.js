@@ -108,7 +108,14 @@ $('#burger').onclick=()=>setOpen(!nav.classList.contains('open'));
 [$('#links'),rail,$('.brand')].forEach(el=>el.addEventListener('click',e=>{if(e.target.closest('a')){$('#universo').classList.add('show');setOpen(false)}}));
 addEventListener('keydown',e=>{if(e.key==='Escape')setOpen(false)});
 const all=[...$d.querySelectorAll('#links a,#rail a')];
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){all.forEach(a=>a.classList.toggle('on',a.hash==='#'+e.target.id));const k=D.zorro.seccion[e.target.id];if(k)say(k)}}),{rootMargin:'-45% 0px -45% 0px'});
+const io=new IntersectionObserver(es=>es.forEach(e=>{
+  if(e.isIntersecting){
+    all.forEach(a=>a.classList.toggle('on',a.hash==='#'+e.target.id));
+
+    const k=D.zorro.seccion[e.target.id];
+    if(k) saySection(e.target.id);
+  }
+}),{rootMargin:'-45% 0px -45% 0px'});
 links.forEach(a=>io.observe($(a.hash)));
 const rv=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');rv.unobserve(e.target)}}),{threshold:.12});
 $d.querySelectorAll('.rv').forEach(el=>rv.observe(el));
