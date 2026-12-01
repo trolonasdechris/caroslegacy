@@ -167,10 +167,63 @@ button{font-family:inherit}:focus-visible{outline:2px solid var(--gold);outline-
 #artistas{list-style:none;counter-reset:a;padding:0;margin:20px 0}
 #artistas li{counter-increment:a;display:flex;align-items:baseline;gap:12px;border-bottom:1px dotted #1c130b77;padding:6px 0 2px;font:400 1.7rem 'Bebas Neue';letter-spacing:.08em}
 #artistas li::before{content:counter(a,upper-roman);color:var(--burg);width:2.2em;font:700 1rem 'Cormorant Garamond'}#artistas em{margin-left:auto;font:italic 600 1rem 'Cormorant Garamond';color:var(--burg);letter-spacing:0}
-.staff{display:block;width:100%;max-width:420px;margin:6px 0 0}
-.spbtn{display:inline-flex;align-items:center;gap:14px;margin-top:22px;font:400 1.22rem 'Bebas Neue';letter-spacing:.24em;color:var(--ivory);text-decoration:none;background:linear-gradient(180deg,#5e1020,#2e0710);border:1px solid var(--gold);padding:15px 24px 12px;box-shadow:0 6px 0 #1c0509;transition:.3s}
-.spbtn svg{width:22px;height:22px;stroke:var(--gold);fill:none;stroke-width:1.6;stroke-linecap:round;margin-top:-3px}.spbtn:hover{transform:translateY(-3px);box-shadow:0 10px 0 #1c0509,0 0 34px #9c1c2a99}
-.spbtn.off{opacity:.55;cursor:not-allowed}.spbtn.off:hover{transform:none;box-shadow:0 6px 0 #1c0509}.nota{font-style:italic;font-size:.95rem;margin:12px 0 0}
+.staff {
+  display: block;
+  width: 100%;
+  max-width: 800px;
+  margin: 6px auto 0;
+}
+
+.spbtn {
+  display: flex;
+  width: fit-content;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  margin: 22px auto 0;
+  font: 400 1.22rem 'Bebas Neue';
+  letter-spacing: .24em;
+  color: var(--ivory);
+  text-decoration: none;
+  background: linear-gradient(180deg,#5e1020,#2e0710);
+  border: 1px solid var(--gold);
+  padding: 15px 24px 12px;
+  box-shadow: 0 6px 0 #1c0509;
+  transition: .3s;
+}
+
+.spbtn svg {
+  width: 22px;
+  height: 22px;
+  stroke: var(--gold);
+  fill: none;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  margin-top: -3px;
+}
+
+.spbtn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 0 #1c0509, 0 0 34px #9c1c2a99;
+}
+
+.spbtn.off {
+  opacity: .55;
+  cursor: not-allowed;
+}
+
+.spbtn.off:hover {
+  transform: none;
+  box-shadow: 0 6px 0 #1c0509;
+}
+
+.nota {
+  font-style: italic;
+  font-size: .95rem;
+  margin: 12px 0 0;
+  text-align: center;
+}
+
 /* V · Registro de mensajes: sobres lacrados */
 .mensajes{background:radial-gradient(60% 50% at 10% 90%,#2a0d12,transparent),linear-gradient(#0b0907,#181310 50%,#0b0907)}
 #msgs{position:relative;z-index:2;max-width:1040px;margin:0 auto}

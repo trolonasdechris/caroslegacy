@@ -1,6 +1,5 @@
 /* Crónicas del Archivo · dragón secreto.
-   Un dragón patrulla la sección mientras está a la vista. Al hacer clic se revela el dibujo original (oculto hasta ese momento).
-   Rutas editables en js/data.js → DATA.cronicas.dragon.src (PNG del dragón) y DATA.cronicas.sorpresa.dibujo (dibujo). */
+   Un dragón patrulla la sección mientras está a la vista. Al hacer clic se revela el dibujo original (oculto hasta ese momento).*/
 (function(){
 const C=DATA.cronicas,sec=document.getElementById('recuerdos'),reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
 if(!C||!sec)return;

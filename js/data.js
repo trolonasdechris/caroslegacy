@@ -40,8 +40,16 @@ Espero que este regalito te recuerde siempre lo querida que sos, lo importante q
 Y acordate siempre de que aunque estemos lejos, aca voy a estar para acompañarte y escucharte cuando necesites.
 Feliz cumpleaños mi tiesonaaa!!👩🏻‍🦲🩷 
 Gracias por ser parte de mi vida y por hacer que ese stream en el 2023 se convirtiera en una de las historias más lindas que tengo para contar🫂`},
-  {de:"Melis",color:"#e07aa8",texto:"[EJEMPLO] Querida Caro:\n\nEscribe aquí tu carta."}],
- // RECUERDOS: orden cronológico. media: lista de FOTOS y/o VIDEOS, ej: [{tipo:"imagen",src:"assets/images/a.jpg"},{tipo:"video",src:"assets/videos/b.mp4",poster:"assets/images/b.jpg"}]. Agrega más objetos para más estrellas.
+  {de:"Melis",color:"#e07aa8",texto:`CaroOoOoo, Feliz cumple Feli
+
+Primero quiero iniciar agradeciéndote por todo estos añitos de amistaaad, sobre todo este que fue donde empezamos a convivir un poco más las cuatro, recuerdo haberte conocido por Fab (aunque mucho antes ya te sacaba por el canal de cierto), al inicio no tratábamos mucho y luego de a poquito te fui molestando para jugar, una de las veces que recuerdo es cuando quise prender y no quería hacerlo sola entonces te dije sí podías acompañarme (creo que fue una de las primeras veces que hablamos por mic sin Fab y fue divertido aunque tenía miedo de no saber que decir), es lindo poder acordarme de esas cosas y darme cuenta de la linda amistad que fuimos formando, para mi eres una de esas amigas con quién se que puedo contar en cualquier momento al igual que espero tú sepas que cuentas conmigo para todo aunque suene quemada la frase pero es real, en resumen quiero también agradecerte por todos los consejos, las risas a media madrugada, por siempre estar y sobre todo por darme el privilegio de ser parte de tú vida.
+
+Te deseo un bonito día, no solo hoy si no toda la vida porque mereces muchas cosas lindas a lo largo de ella y sobre todo espero que cumplas todas las cosas que tengas en mente porque eres muy capaz y lo sabes.
+
+Espero poder seguir compartiendo ese amor por la lectura y los dragones contigo, que esperemos un día tener uno para quemar a todos, digo volar (algo que cumpliremos en nuestros sueños más locos), al igual que sigamos compartiendo esos momentos para despejarnos de todo (estresarnos más) y jugar.
+
+Graciaas Caro por ser tú y que sigamos viviendo más cosas juntaas, guardando más recuerdos, compartiendo más risas y esperemos un día poder conocernos las 4 y seguir haciendo locuras sisis, Te quiero un montón. 🩷🩷`}],
+ // RECUERDOS: media: lista de FOTOS y/o VIDEOS, ej: [{tipo:"imagen",src:"assets/images/a.jpg"},{tipo:"video",src:"assets/videos/b.mp4",poster:"assets/images/b.jpg"}]. Agrega más objetos para más estrellas.
  recuerdos:[
   {fecha:"Febrero 2023",titulo:"[Ejemplo] Nos conocimos",texto:"Describe el recuerdo real.",media:[]},
   {fecha:"2023",titulo:"[Ejemplo] Recuerdo 2",texto:"Texto editable.",media:[]},
@@ -54,7 +62,7 @@ Gracias por ser parte de mi vida y por hacer que ese stream en el 2023 se convir
   {fecha:"Diciembre 2026",titulo:"[Ejemplo] Recuerdo 9",texto:"Texto editable.",media:[]}],
  musica:{texto:"Por otro lado, la música también fue una de las cositas que nos unió. Siempre tenemos presentes a CNCO y ahora acompañamos a Chris en su etapa como solista. Pero, en sí, hay tantas canciones que nos traen recuerdos que quisimos juntar algunas de nuestras favoritas y otras que, simplemente, nos hacen acordar a ti.",
   // ENLACE DE SPOTIFY (solo botón externo, sin reproductor propio). Pega aquí tu playlist (cualquier enlace de "Compartir" de Spotify sirve, también el URI spotify:playlist:...)
-  spotify:"",portada:"",artistas:["Christopher Vélez","Stray Kids","ATEEZ","CNCO"]} /* portada: "assets/images/playlist.jpg" */,
+  spotify:"",portada:"assets/dibujo/DibujoYane.jpeg"},
  // MENSAJES 
  mensajes:[{de:"Melongas",texto:`Mi pelonaaaaaa, ¡feliz cumple carito!, espero cumplas muchísimos años más, sabes que se te quiere muchísimo. Eres una persona increíble y solo mereces que te pasen cosas lindas, pasatela increíble, tqm 🤍`},
   {de:"Beberly",texto:`Carito happy birthdayyyyyy !!! espero que hoy te la pases rodeada de todas las personitas que te quieren, en este día tan especial te deseo todo lo mejor del mundo, que la pases increíble por qué eres una gran persona y cada paso que des te acerque a todos tus sueños, sigue siendo la pro que eres en los videogames 🫶🏻🤭 se te aprecia un monton 🎂🎂🎉 un abrazito 🫂`},
