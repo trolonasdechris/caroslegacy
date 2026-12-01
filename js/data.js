@@ -1,23 +1,45 @@
-/* ===== CONTENIDO EDITABLE =====  Todo es texto de EJEMPLO: reemplázalo por el real. */
 window.DATA={
  frase:"Toda gran historia está llena de aventuras, encuentros y personas que dejan huella en el camino. Hoy preparamos este pequeño regalo para ti, como una forma de celebrar tu historia y recordarte lo especial que eres para quienes tenemos la suerte de compartir la vida contigo. Que tus 23 años sean el comienzo de un capítulo extraordinario.",
- // CARTAS: una por amiga. Cambia nombre, color y texto.
+ // CARTAS:
  cartas:[
   {de:"Chaneke.zip",color:"#d9a521",texto:`Mi Queridísima Tiesona: 
-¿Por dónde empiezo? Mmm, a ver, retrocedamos al 2023, cuando cierto furro terminó de unirnos en las privs de Fortnite JAJAJA. Pensar que antes ya te ubicaba por el fandom en Twitter, habíamos interactuado unas cuantas veces y hasta me medio intimidabas, pero aún así tenía la sensación de que nos podríamos llevar muy bien si algún día llegábamos a conocernos. Y míranos ahora, más inseparables que nunca desde entonces.
+¿Por dónde empiezo? Mmm, a ver, retrocedamos al 2023, cuando cierto furro terminó de unirnos en las privs de Fortnite JAJAJA. Pensar que antes ya te veía por el fandom en Twitter, habíamos interactuado unas cuantas veces y no supero que ME INTIMIDABAS JAJA, pero aún así tenía la sensación de que nos podríamos llevar muy bien si algún día llegábamos a conocernos. Y míranos ahora, más inseparables que nunca desde entonces.
 
-Ese San Valentín del 2023 terminó convirtiéndose en una de las fechas más importantes para ambas. Me acuerdo de cómo, en plenas rondas de ese día, interactuábamos como si nos conociéramos de toda la vida JAJAJA. Y es que de verdad creo al 100% que estábamos destinadas a conocernos y terminar siendo amigas. Agradezco infinitamente al zelev y a la vida por habernos hecho coincidir, porque te has convertido en una parte fundamental de mi vida mi tiesona pelonette.
+Ese San Valentín del 2023 terminó convirtiéndose en una de las fechas más importantes para ambas. Me acuerdo de cómo ese día interactuábamos en el fort y chat como si nos conociéramos de toda la vida JAJAJA. Y es que de verdad creo al 100% que estábamos destinadas a conocernos y terminar siendo amigas. Agradezco infinitamente al zelev y a la vida por habernos hecho coincidir, porque te has convertido en una parte fundamental de mi vida mi tiesona pelonette.
 
-Gracias por tu hermosa amistad, por todas las risas, las bromas, los chismes y, literalmente, los mil momentos que hemos compartido. Por todas esas experiencias en las que hemos podido acompañarnos y ser parte de la vida de la otra. Como cuando conociste a los chicos y, sobre todo, a Chris, que estuvimos viviendo contigo todo lo del meet y esa reacción de cuando te reconoció. Son momentos que me encanta haber podido compartir contigo y que guardo con muchísimo cariño.
+Gracias por tu hermosa amistad, por todas las risas, las bromas, los juegos, los chismes y por los mil momentos que hemos ido acumulando juntas. Por todas esas experiencias en las que hemos podido acompañarnos y ser parte de la vida de la otra. Desde la UCT, las experiencias de todas las pinches hasta todo lo que vivimos contigo durante tu meet, especialmente la reacción cuando Chris te reconoció LLOROO. Sin duda fue uno de los momentos más LINDOS y me hizo demasiado feliz poder estar ahí contigo, aunque fuera a la distancia, para emocionarnos juntas. Son de esas cositas que me encanta recordar y que hacen que le tenga tanto cariño a todo lo que hemos vivido.
 
-De verdad, eres una personita increíble mi Caro, y quiero que siempre tengas presente que puedes contar conmigo para lo que sea. Aquí voy a estar para acompañarte, incluso a la distancia, para celebrar cada uno de tus logros y también para estar contigo en los momentos no tan buenos. Estoy muy orgullosa de ti y de todo lo que has ido logrando. Me hace muy feliz verte cumplir tus metas y saber que todavía te esperan tantas cosas bonitas. Espero que tú también puedas reconocer lo increíble que eres y lo mucho que vales. Ya sabes que cuentas conmigo en las buenas y en las malas siempreee.
+De verdad, eres una personita increíble mi Caro, y quiero que siempre tengas presente que puedes contar conmigo para lo que sea. Aquí voy a estar para acompañarte, incluso a la distancia, para celebrar cada uno de tus logros y también para estar contigo en los momentos no tan buenos. Estoy muy pero muyyyy orgullosa de ti y de todo lo que has ido logrando. Me hace muy feliz verte cumplir tus metas y saber que todavía te esperan tantas cosas bonitas. Espero que tú también puedas reconocer lo increíble que eres y lo mucho que vales mi tiesona. Ya sabes que cuentas conmigo en las buenas y en las malas siempreee.
 
 No te haces una idea de lo muchísimo que aprecio tu amistad y de cuánto te quiero mi careloca. Ya quiero que llegue el día en que por fin podamos conocernos en persona y juntarnos con las trolonas para hacer realidad todos esos mil planes que tenemos pendientes.
 
-En fin, gracias por todito mi pelona. Te deseo siempre lo mejor de lo mejor y espero que pases un cumpleaños hermosísimo rodeada de las personitas que más quieres. Te mereces todo lo bonito que pueda ofrecerte la vida y, por supuesto, muchos pelos para esa pelada JAJAJAJA tqm.
+En fin, gracias por toditoooo mi pelona. Te deseo siempre lo mejor de lo mejoor y espero que pases un cumpleaños hermosísimo rodeada de las personitas que más quieres. Te mereces todo lo bonito que pueda ofrecerte la vida y por supuesto, muchos pelos para esa pelada JAJAJAJA tqmmm.
 
 Te mando un abrazote enorme y un besote en la coli. Te adoro muchísimooo, ¡feliz cumpleaños mi DTDTDT! <3`},
-  {de:"Campeta Treintona",color:"#3aa0e8",texto:"[EJEMPLO] Querida Caro:\n\nEscribe aquí tu carta."},
+  {de:"Campeta Treintona",color:"#3aa0e8",texto:`Mi caro tiesonaaa pelonette dt dt dt calienta pizzas🍕🩷
+
+no sabes lo feliz que me hace poder escribirte esto y tener la oportunidad de recordarte lo muchísimo que te quiero y de lo importante que sos para mí.
+Quien diría que allá por 2023, en un stream de Christopher y jugando fortnite iba a conocerte, en ese momento éramos chicas que coincidían en el juego, en el chat o solo por estar viendo el stream. Nos encontrábamos una y otra vez, hasta que empezamos a hablar, a jugar más seguidos juntas y compartíamos ese amor tan grande por Chris AJSJJA, y de a poquito sin darnos cuenta empezamos a formar parte de la vida de la otra☝🏻
+Pero si hay algo que siempre voy a recordar son todas esas madrugadas jugando con él😭 y dios, que lindo fue compartir todos esos momentos con vos, nosotras ahí a cualquier hora esperando que prendiera micrófono, esperando que nos escuchara o nos diga algo y emocionándonos por cada mínima interacción. Y que felicidad nos daba saber que estaba escuchando y siempre estaba ahí para seguirnos alguna jodita JAJSJA.
+Esas madrugadas tenían algo tan especial que hoy las seguimos recordando y nos agarra una nostalgia hermosa🥹
+Y qué lindo era tener a alguien con quien emocionarme por las mismas cosas, compartir todos esos momentos y con quien después poder hablar de todo lo que había pasado. Y si pudiera volver a algunas de esas madrugadas por un ratito, lo haría sin pensarlo.
+Después con el tiempo, con algunas chicas del chat hicimos un grupo, y ahí fue cuando todo empezó a cambiar un poco más, entre tantas personas, tantas conversaciones y tantas risas, vos y yo conectamos tanto, junto con nuestra chaneke, que de ahí nació la famosa Tripleta, todo gracias a un mismo cantante y sin darnos cuenta pasaron años.
+Al tiempo llegó nuestra Meli para completar todavía más este grupito tan lindo, me parece tan loco pensar que todo empezó por el trolo ese JAJSJAJ porque si, Chris fue quien nos junto básicamente pero fueron nuestras conversaciones, nuestras risas, nuestra confianza y las ganas de seguir compartiendo todo entre nosotras y ahora me doy cuenta de que pasaron montón de años. Ya en nada vamos a cumplir cuatro años de amistad.
+CUATRO AÑOS de conocernos, de compartir momentos, de hablar, de reírnos, de tener nuestras propias bromas, nuestras palabras y nuestras ocurrencias. Me conociste con 16 años recién cumplidos y es muy lindo saber que crecimos un poquito juntas.
+
+Es increíble como una persona puede vivir tan lejos y que igual pueda sentirse tan cerca. Me encantaría que algún día podamos tener ese encuentro que tanto esperamos, mirarnos y decir “no puede ser que por fin estemos juntas” JAHSJAJAJ, me imagino todas las fotos, las risas, las anécdotas, las cosas que vamos a hacer y seguramente emocionarnos por poder estar juntas después de esperar años. Y OBVIO no puede faltar nuestro sueño de algún día compartir un concierto de Christopher🦊🧡
+
+Gracias por ser mi amiga y una de esas personas que llegaron a mi vida de la forma más inesperada y terminaron ocupando un lugar enorme en mi corazón.
+
+Gracias por todas las veces que compartimos algo, por las risas que seguramente nadie más entendería y por hacer que una amistad a tantos kilómetros de distancia se sienta tan real y cercana🫂
+
+Ojalá nunca perdamos esa emoción por Chris, esas ganas de compartir todo, esas joditas que solamente nosotras entendemos y esa forma tan nuestra de convertir cualquier momento en algo especial.
+
+Te quiero muchísimo mi pelona. Mucho más de lo que probablemente te digo, me hace muy feliz haberte conocido y me hace todavía más feliz que después de tantos años seguimos siendo tan unidas.
+Espero que este regalito te recuerde siempre lo querida que sos, lo importante que te volviste para nosotras y lo mucho que deseamos que seas feliz. Que nunca te falten motivos para sonreír, personas que te quieran y todos esos sueños que te hagan ilusión.
+Y acordate siempre de que aunque estemos lejos, aca voy a estar para acompañarte y escucharte cuando necesites.
+Feliz cumpleaños mi tiesonaaa!!👩🏻‍🦲🩷 
+Gracias por ser parte de mi vida y por hacer que ese stream en el 2023 se convirtiera en una de las historias más lindas que tengo para contar🫂`},
   {de:"Melis",color:"#e07aa8",texto:"[EJEMPLO] Querida Caro:\n\nEscribe aquí tu carta."}],
  // RECUERDOS: orden cronológico. media: lista de FOTOS y/o VIDEOS, ej: [{tipo:"imagen",src:"assets/images/a.jpg"},{tipo:"video",src:"assets/videos/b.mp4",poster:"assets/images/b.jpg"}]. Agrega más objetos para más estrellas.
  recuerdos:[
@@ -33,7 +55,7 @@ Te mando un abrazote enorme y un besote en la coli. Te adoro muchísimooo, ¡fel
  musica:{texto:"Por otro lado, la música también fue una de las cositas que nos unió. Siempre tenemos presentes a CNCO y ahora acompañamos a Chris en su etapa como solista. Pero, en sí, hay tantas canciones que nos traen recuerdos que quisimos juntar algunas de nuestras favoritas y otras que, simplemente, nos hacen acordar a ti.",
   // ENLACE DE SPOTIFY (solo botón externo, sin reproductor propio). Pega aquí tu playlist (cualquier enlace de "Compartir" de Spotify sirve, también el URI spotify:playlist:...)
   spotify:"",portada:"",artistas:["Christopher Vélez","Stray Kids","ATEEZ","CNCO"]} /* portada: "assets/images/playlist.jpg" */,
- // MENSAJES (~10): agrega o edita.
+ // MENSAJES 
  mensajes:[{de:"Melongas",texto:`Mi pelonaaaaaa, ¡feliz cumple carito!, espero cumplas muchísimos años más, sabes que se te quiere muchísimo. Eres una persona increíble y solo mereces que te pasen cosas lindas, pasatela increíble, tqm 🤍`},
   {de:"Beberly",texto:`Carito happy birthdayyyyyy !!! espero que hoy te la pases rodeada de todas las personitas que te quieren, en este día tan especial te deseo todo lo mejor del mundo, que la pases increíble por qué eres una gran persona y cada paso que des te acerque a todos tus sueños, sigue siendo la pro que eres en los videogames 🫶🏻🤭 se te aprecia un monton 🎂🎂🎉 un abrazito 🫂`},
   {de:"Buhona",texto:`Carito! 
@@ -64,7 +86,6 @@ Feliii día carito, espero la pases muy bien con tus amigos y familiares ✨🫂
    {de:"J.",tipo:"video",src:"assets/videos/SaludoJ.mp4"},
 ],
 
-
 mensajeJunto:"Y bueno Caro, no podía faltar un pequeño recopilatorio de tantos momentos que hemos compartido contigo. Entre risas, ocurrencias y recuerdos que guardamos con muchísimo cariño, quisimos juntar un pedacito de todo lo vivido. Gracias por cada momento y por todas las anécdotas que todavía nos quedan por contar. Esperamos que al verlo sonrías tanto como nosotras al recordar cada uno de estos momentos. ",
 video:{poster:"",src:""}, // ej: src:"assets/videos/recap.mp4", poster:"assets/images/portada.jpg"
 felicitacion:"Caro, si algo tenemos claro es que la vida es mucho más bonita desde que coincidimos contigo. Ojalá este nuevo capítulo te regale tantas alegrías como las que tú nos has dado. Nos quedan muchísimas partidas, risas, locuras y recuerdos por crear. ¡Felices 23! Te amamos muchísimo.",
@@ -78,15 +99,121 @@ cronicas:{
    dibujo:"assets/dibujo/DibujoYane.jpeg", 
    provisional:"assets/dibujo/provisional.svg", // Se muestra SOLO si el archivo anterior no existe todavía.
    alt:"Dibujo hecho para Caro por una de sus amigas",
-   autora:"— Con cariño, Yane.", // opcional: pon el nombre de quien lo dibujó, ej. "Dibujo de Fab". Vacío = no se muestra.
+   autora:"— Con cariño, Yane.", 
    rotulo:"Hallazgo en las crónicas",
    titulo:"Un dragón guardaba esto para ti",
    texto:"Entre tantos tesoros que podría proteger un dragón de Basgiath, este tiene uno muy especial reservado para ti: un pequeño detalle que Yane preparó con muchísimo cariño como parte de este regalo. Esperamos que te guste y que lo guardes con mucho cariño. 🐉✨",
    cerrar:"Volver a las crónicas"}},
  // ZORRITO: frases editables. Los apodos van aquí como bromas.
  zorro:{
-  clics:["¡Hola, Caro! 🦊","¡Hop! 🦊","¡Tiesona! 🦊","¡Hola, pelona! 🦊","¡Hola, Calienta Pizzas! 🦊","¡Hola, Carito! 🦊","¡Hola, Carito! 🦊","¡Hola, Carito! 🦊"],
-  frases:["Soy Zelev, te acompañaré por los pasillos de Basgiath. 🦊","¡Caro, estas crónicas se escribieron para ti!","¡Psst! Hay tres cartas selladas esperándote.","¿Ya leíste todas las crónicas del Archivo?","No te vayas sin pasar por el Salón de los bardos 🎧","Tengo una sorpresa escondida para ti.","¡Feliz cumpleaños, Caro!","Tu historia en Basgiath apenas comienza.","Hola, Calienta Pizzas 🍕","Pelona, ¿ya viste al dragón sospechoso?","DT DT DT 😛","Carito me hable de usteee 🗣️"],
-  pistas:["Creo que hay algo que todavía no has descubierto...","He visto una sombra con alas sobre las crónicas…","No puedo contarte el secreto, pero alguien con alas sabe dónde está."],
-  seccion:{cartas:"¡Rompe los sellos de los sobres!",recuerdos:"Lee las crónicas ✨",musica:"Los bardos te esperan 🎧",musica:"A Caro le gusta la Gasolinaa 🗣️",mensajes:"Hay sobres sin remitente esperándote. 💌",final:"Último capítulo… ¡lo mejor viene ahora!"}}
+  clics:[
+  "¡Hola, Caro! 🦊",
+  "¡Tiesona! 🦊",
+  "¡Hola, pelona! 👩‍🦲",
+  "¡Hola, Calienta Pizzas! 🍕",
+  "¡Hola, Carito! 🦊",
+  "¡Aparecisteee! 👀",
+  "¡Mi pelona favorita! 👩‍🦲",
+  "¡Qué milagro verte por aquí! 👀",
+  "¡Caro, reportándose! 📢",
+  "¡Hop, hop, hop! 🦊",
+  "¡La cumpleañera ha llegado! 🎂",
+  "¡Carito me hable de usteee! 🗣️",
+  "¡DT DT DT! 😛",
+  "¡Un beso en la coli!😘",
+  "¡Te estaba esperando, tiesona! 🦊",
+  "¡Atención, llegó Caro! 📢",
+  "¡Calienta Pizzas en línea! 🍕",
+  "¡Se te quiere muchísimo! 💗",
+  "¡Una jinete anda suelta! 🐉"
+],
+
+frases:[
+  "Soy Zelev, te acompañaré por los pasillos de Basgiath 🦊",
+  "¡Caro, estas crónicas se escribieron para ti!",
+  "¡Psst! Hay tres cartas selladas esperándote 🗣️",
+  "¿Ya leíste todas las crónicas del Archivo?👀",
+  "No te vayas sin pasar por el Salón de los bardos 🎧",
+  "Tengo una sorpresa escondida para ti",
+  "¡Feliz cumpleaños, Caro! 🎂",
+  "Tu historia en Basgiath apenas comienza",
+  "Hola, Calienta Pizzas 🍕",
+  "Pelona, ¿ya viste al dragón sospechoso?",
+  "DT DT DT 😛",
+  "Carito me hable de usteee 🗣️",
+  "¡Bienvenida a tu propio capítulo, tiesona!",
+  "Dicen que las mejores historias comienzan con una amistad 🫶",
+  "Por aquí se respira mucho cariño y un poquito de locura 😛",
+  "¡No olvides revisar cada rincón! Hay secretos por descubrir 👀",
+  "Tres trolonas han preparado algo muy especial para ti 💌",
+  "¿Lista para revivir algunas de nuestras aventuras? 🥹",
+  "Hasta los dragones saben que hoy es un día especial 🐉",
+  "¡Esta historia no sería la misma sin ti, Carito!",
+  "¡Hoy las reglas de Basgiath dicen que tienes que dejarte engreír!",
+  "¿Quién diría que de tantas casualidades saldría una amistad tan bonita?",
+  "¡Sonríe, pelona! Este capítulo es todo tuyo💗",
+  "¡Espero que tengas provisiones, porque hay mucho por leer! 📜",
+  "No todos los días se celebra el nacimiento de una leyenda. 🐉"
+],
+
+pistas:[
+  "Creo que hay algo que todavía no has descubierto...",
+  "He visto una sombra con alas sobre las crónicas…",
+  "No puedo contarte el secreto, pero alguien con alas sabe dónde está.",
+  "Psst... tres personas dejaron algo especial por aquí. 💌",
+  "No todo lo importante está escrito en las páginas principales. 👀",
+  "Hay un pequeño tesoro escondido entre estos pasillos.",
+  "¿Escuchaste eso? Creo que un dragón intenta llamar tu atención. 🐉"
+],
+
+seccion:{
+  cartas:[
+    "¡Rompe los sellos de los sobres! 💌",
+    "Tres cartas, tres pedacitos de cariño para ti 💗",
+    "¡Los mensajes de tus trolonas te esperan!",
+    "Abre cada sobre, pelona 👀",
+    "Advertencia: podrías ponerte sentimental jeje",
+    "Hay cositas que queríamos decirte desde hace tiempo 🫶",
+    "¡Que comience la lectura, Carito!"
+  ],
+
+  recuerdos:[
+    "Lee las crónicas y revive nuestras aventuras ✨",
+    "¡Ay, los buenos tiempos! 🥹",
+    "¿Te acuerdas de cuando empezó todo?",
+    "Tantos momentos y todavía nos quedan muchísimos más 💗",
+    "Prepárate para un viajecito por nuestros recuerdos",
+    "¡Prohibido decir que no te acuerdas! 🤫",
+    "Cada aventura tiene un lugarcito en estas crónicas 📜"
+  ],
+
+  musica:[
+    "¡Los bardos te esperan! 🎧",
+    "¡A Caro le gusta la Gasolinaaa! 🗣️",
+    "¡Que suene la música, pelona! 🎶",
+    "Un poquito de CNCO nunca viene mal 👀",
+    "¡Este salón tiene mucho ritmo! 💃",
+    "Chris tiene su lugar asegurado en estas crónicas 🎤",
+    "Hay canciones que siempre nos van a recordar a ti 🖤"
+  ],
+
+  mensajes:[
+    "Hay sobres sin remitente esperándote 💌",
+    "¡Mira cuánta gente ha venido a saludarte!",
+    "¡No estás preparada para tanto cariño! 🥹",
+    "Cada sobre guarda un mensajito especial para ti.",
+    "¡A ver qué te escribieron, tiesona!",
+    "Hoy todo Basgiath tiene algo que decirte 🐉"
+  ],
+
+  final:[
+    "Último capítulo… ¡lo mejor viene ahora! 🐉",
+    "Toda gran historia merece un cierre bonito ✨",
+    "Pero tranquila, que esta aventura no termina aquí ",
+    "¡Las mejores historias nunca tienen un verdadero final!",
+    "Tres trolonas, una amistad y un montón de recuerdos 💗",
+    "Que este nuevo capítulo te traiga cosas preciosas, Caro",
+    "Y recuerda, tiesona: todavía nos quedan mil aventuras por vivir🖤"
+  ]
+ }}
 };
