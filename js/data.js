@@ -95,7 +95,7 @@ Disfruta mucho tu día🎂✨`},
    {de:"J.",tipo:"video",src:"assets/videos/SaludoJ.mp4"},
 ],
 
-mensajeJunto:"Y bueno Tiesona, no podía faltar un pequeño recopilatorio de todo lo que hemos compartido contigo. Entre risas, ocurrencias y recuerdos que guardamos con muchísimo cariño, quisimos juntar un pedacito de todo lo vivido. Gracias por cada momento y por todas las anécdotas que todavía nos quedan por contar. Esperamos que al verlo sonrías tanto como nosotras al recordar cada uno de estos momentos. ",
+mensajeJunto:"No podía faltar un pequeño recopilatorio de todo lo que hemos compartido contigo. Entre risas, ocurrencias y recuerdos que guardamos con muchísimo cariño, quisimos juntar un pedacito de todo lo vivido. Gracias por cada momento y por todas las anécdotas que todavía nos quedan por contar. Esperamos que al verlo sonrías tanto como nosotras al recordar cada uno de estos momentos. ",
 video:{poster:"",src:""}, // ej: src:"assets/videos/recap.mp4", poster:"assets/images/portada.jpg"
 felicitacion:"Por último, Caro, si algo tenemos claro es que la vida es mucho más bonita desde que coincidimos contigo. Ojalá este nuevo capítulo te regale tantas alegrías como las que tú nos has dado. Esperamos que te haya gustado esta pequeña sorpresa que preparamos con mucho cariño para ti. ¡Felices 23! Te amamos muchísimooo y que esta historia siga teniendo muchísimos capítulos más. ",
  // CRÓNICAS: dragón que sobrevuela la línea de tiempo y esconde una sorpresa (js/cronicas.js)
