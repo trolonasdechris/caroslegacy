@@ -3,7 +3,7 @@ window.DATA={
  // CARTAS:
  cartas:[
   {de:"Chaneke.zip",color:"#d9a521",texto:`Mi Queridísima Tiesona: 
-¿Por dónde empiezo? Mmm, a ver, retrocedamos al 2023, cuando cierto furro terminó de unirnos en las privs de Fortnite JAJAJA. Pensar que antes ya te veía por el fandom en Twitter, habíamos interactuado unas cuantas veces y no supero que ME INTIMIDABAS JAJA, pero aún así tenía la sensación de que nos podríamos llevar muy bien si algún día llegábamos a conocernos. Y míranos ahora, más inseparables que nunca desde entonces.
+¿Por dónde empiezo? Mmm, a ver, retrocedamos al 2023, cuando cierto furro terminó de unirnos en las privs de Fortnite JAJAJA. Pensar que antes ya te veía por el fandom en Twitter, habíamos interactuado unas cuantas veces y no supero que me intimidabas loca JAJA, pero aún así tenía la sensación de que nos podríamos llevar muy bien si algún día llegábamos a conocernos. Y míranos ahora, más inseparables que nunca desde entonces.
 
 Ese San Valentín del 2023 terminó convirtiéndose en una de las fechas más importantes para ambas. Me acuerdo de cómo ese día interactuábamos en el fort y chat como si nos conociéramos de toda la vida JAJAJA. Y es que de verdad creo al 100% que estábamos destinadas a conocernos y terminar siendo amigas. Agradezco infinitamente al zelev y a la vida por habernos hecho coincidir, porque te has convertido en una parte fundamental de mi vida mi tiesona pelonette.
 
@@ -49,20 +49,19 @@ Te deseo un bonito día, no solo hoy si no toda la vida porque mereces muchas co
 Espero poder seguir compartiendo ese amor por la lectura y los dragones contigo, que esperemos un día tener uno para quemar a todos, digo volar (algo que cumpliremos en nuestros sueños más locos), al igual que sigamos compartiendo esos momentos para despejarnos de todo (estresarnos más) y jugar.
 
 Graciaas Caro por ser tú y que sigamos viviendo más cosas juntaas, guardando más recuerdos, compartiendo más risas y esperemos un día poder conocernos las 4 y seguir haciendo locuras sisis, Te quiero un montón. 🩷🩷`}],
- // RECUERDOS: media: lista de FOTOS y/o VIDEOS, ej: [{tipo:"imagen",src:"assets/images/a.jpg"},{tipo:"video",src:"assets/videos/b.mp4",poster:"assets/images/b.jpg"}]. Agrega más objetos para más estrellas.
+ // RECUERDOS:
  recuerdos:[
-  {fecha:"Febrero 2023",titulo:"[Ejemplo] Nos conocimos",texto:"Describe el recuerdo real.",media:[]},
-  {fecha:"2023",titulo:"[Ejemplo] Recuerdo 2",texto:"Texto editable.",media:[]},
-  {fecha:"2023",titulo:"[Ejemplo] Recuerdo 3",texto:"Texto editable.",media:[]},
-  {fecha:"2024",titulo:"[Ejemplo] Recuerdo 4",texto:"Texto editable.",media:[]},
-  {fecha:"2024",titulo:"[Ejemplo] Recuerdo 5",texto:"Texto editable.",media:[]},
-  {fecha:"2025",titulo:"[Ejemplo] Recuerdo 6",texto:"Texto editable.",media:[]},
-  {fecha:"2025",titulo:"[Ejemplo] Recuerdo 7",texto:"Texto editable.",media:[]},
-  {fecha:"2026",titulo:"[Ejemplo] Recuerdo 8",texto:"Texto editable.",media:[]},
-  {fecha:"Diciembre 2026",titulo:"[Ejemplo] Recuerdo 9",texto:"Texto editable.",media:[]}],
- musica:{texto:"Por otro lado, la música también fue una de las cositas que nos unió. Siempre tenemos presentes a CNCO y ahora acompañamos a Chris en su etapa como solista. Pero, en sí, hay tantas canciones que nos traen recuerdos que quisimos juntar algunas de nuestras favoritas y otras que, simplemente, nos hacen acordar a ti.",
-  // ENLACE DE SPOTIFY (solo botón externo, sin reproductor propio). Pega aquí tu playlist (cualquier enlace de "Compartir" de Spotify sirve, también el URI spotify:playlist:...)
-  spotify:"",portada:"assets/dibujo/DibujoYane.jpeg"},
+  {fecha:"2023",titulo:"Donde todo comenzó",texto:`Todo empezó en San Valentín, cuando Zelev hizo un stream en Twitch y se animó a jugar Fort con nosotras, las del chatsito. Poco a poco se fueron dando más partidas y, sin darnos cuenta, empezamos a compartir un montón de risas, bromas y momentos juntas.
+Fue el año de tu famosa «pizza», de cuando nació la tripleta y de momentos muy especiales, como cuando conociste a Christopher. También hubo muchísimas partidas que hoy recordamos con nostalgia y que seguro nos sacan una sonrisa cada vez que las vemos.
+Quién diría que todo empezaría con unas partidas de Fort y terminaríamos teniendo tantos recuerdos juntas.🖤`,media:[{tipo:"video",src:"assets/videos/2023.mp4",poster:"assets/images/Portada2023.png"}]},
+  {fecha:"2024",titulo:"Y la historia creció",texto:`Si en 2023 todo empezó, en 2024 nuestra historia siguió creciendo con muchas más partidas, nuevas ocurrencias y personas que se fueron sumando. Seguimos jugando con Zelev, probando creativos y también conocimos a Jona y Paco, que sin duda se convirtieron en personas importantes para nosotras y con quienes compartimos un montón de juegos y buenos momentos.
+Y obvio no podemos olvidarnos del reto de Zelev de saltar y caer en la tirolesa, que fue de las mejores cosas de ese año JAJAJA. Lo intentamos MIL VECES y hasta subimos nuestro video a Twitter (ENCIMA EL DE CON LOS MICS PRENDIDOS). Y cuando vimos que Chris lo había visto y nos respondió, NOOO, NOS VOLVIMOS LOCAS JAJAJA.
+Otro año más de juegos, risas y personas que hicieron crecer esta historia.🖤`,media:[{tipo:"video",src:"assets/videos/2024.mp4",poster:"assets/images/Portada2024.png"}]},
+  {fecha:"2025",titulo:"[Ejemplo]",texto:"Texto editable.",media:[]},
+  {fecha:"2026",titulo:"[Ejemplo]",texto:"Texto editable.",media:[]}],
+ musica:{texto:"Por otro lado, la música también fue una de las cositas que nos unió. Siempre tenemos presentes a CNCO y ahora acompañamos a Chris en su etapa como solista. Pero, en sí, hay tantas canciones que nos traen recuerdos que quisimos juntar algunas de nuestras favoritas y otras que, simplemente, nos hacen acordar a ti. Esperamos te guste tiesona! ",
+  // ENLACE DE SPOTIFY.
+  spotify:"https://open.spotify.com/playlist/4vflKBhQppM7HMllzkRjJv?si=b8e544712385406e&pt=a59324f3655cd3d7a67b063b29413342",portada:"assets/dibujo/DibujoYane.jpeg"},
  // MENSAJES 
  mensajes:[{de:"Melongas",texto:`Mi pelonaaaaaa, ¡feliz cumple carito!, espero cumplas muchísimos años más, sabes que se te quiere muchísimo. Eres una persona increíble y solo mereces que te pasen cosas lindas, pasatela increíble, tqm 🤍`},
   {de:"Beberly",texto:`Carito happy birthdayyyyyy !!! espero que hoy te la pases rodeada de todas las personitas que te quieren, en este día tan especial te deseo todo lo mejor del mundo, que la pases increíble por qué eres una gran persona y cada paso que des te acerque a todos tus sueños, sigue siendo la pro que eres en los videogames 🫶🏻🤭 se te aprecia un monton 🎂🎂🎉 un abrazito 🫂`},
@@ -96,25 +95,25 @@ Disfruta mucho tu día🎂✨`},
    {de:"J.",tipo:"video",src:"assets/videos/SaludoJ.mp4"},
 ],
 
-mensajeJunto:"Y bueno Caro, no podía faltar un pequeño recopilatorio de tantos momentos que hemos compartido contigo. Entre risas, ocurrencias y recuerdos que guardamos con muchísimo cariño, quisimos juntar un pedacito de todo lo vivido. Gracias por cada momento y por todas las anécdotas que todavía nos quedan por contar. Esperamos que al verlo sonrías tanto como nosotras al recordar cada uno de estos momentos. ",
+mensajeJunto:"Y bueno Tiesona, no podía faltar un pequeño recopilatorio de todo lo que hemos compartido contigo. Entre risas, ocurrencias y recuerdos que guardamos con muchísimo cariño, quisimos juntar un pedacito de todo lo vivido. Gracias por cada momento y por todas las anécdotas que todavía nos quedan por contar. Esperamos que al verlo sonrías tanto como nosotras al recordar cada uno de estos momentos. ",
 video:{poster:"",src:""}, // ej: src:"assets/videos/recap.mp4", poster:"assets/images/portada.jpg"
-felicitacion:"Caro, si algo tenemos claro es que la vida es mucho más bonita desde que coincidimos contigo. Ojalá este nuevo capítulo te regale tantas alegrías como las que tú nos has dado. Nos quedan muchísimas partidas, risas, locuras y recuerdos por crear. ¡Felices 23! Te amamos muchísimo.",
+felicitacion:"Por último, Caro, si algo tenemos claro es que la vida es mucho más bonita desde que coincidimos contigo. Ojalá este nuevo capítulo te regale tantas alegrías como las que tú nos has dado. Esperamos que te haya gustado esta pequeña sorpresa que preparamos con mucho cariño para ti. ¡Felices 23! Te amamos muchísimooo y que esta historia siga teniendo muchísimos capítulos más. ",
  // CRÓNICAS: dragón que sobrevuela la línea de tiempo y esconde una sorpresa (js/cronicas.js)
 cronicas:{
   aviso:"¿Eso fue una sombra con alas sobre las crónicas? 👀",
   dragon:{
-   src:"assets/dragon/dragon-volando.png", // ← PNG del dragón (vista cenital, fondo transparente). Cámbialo aquí si usas otro archivo.
+   src:"assets/dragon/dragon-volando.png",
    alt:"Un dragón sobrevuela las crónicas"},
   sorpresa:{
    dibujo:"assets/dibujo/DibujoYane.jpeg", 
-   provisional:"assets/dibujo/provisional.svg", // Se muestra SOLO si el archivo anterior no existe todavía.
+   provisional:"assets/dibujo/provisional.svg",
    alt:"Dibujo hecho para Caro por una de sus amigas",
    autora:"— Con cariño, Yane.", 
    rotulo:"Hallazgo en las crónicas",
    titulo:"Un dragón guardaba esto para ti",
    texto:"Entre tantos tesoros que podría proteger un dragón de Basgiath, este tiene uno muy especial reservado para ti: un pequeño detalle que Yane preparó con muchísimo cariño como parte de este regalo. Esperamos que te guste y que lo guardes con mucho cariño. 🐉✨",
    cerrar:"Volver a las crónicas"}},
- // ZORRITO: frases editables. Los apodos van aquí como bromas.
+ // ZORRITO: frases editables.
  zorro:{
   clics:[
   "¡Hola, Caro! 🦊",
@@ -161,7 +160,7 @@ frases:[
   "¡Esta historia no sería la misma sin ti, Carito!",
   "¡Hoy las reglas de Basgiath dicen que tienes que dejarte engreír!",
   "¿Quién diría que de tantas casualidades saldría una amistad tan bonita?",
-  "¡Sonríe, pelona! Este capítulo es todo tuyo💗",
+  "¡Sonríe, pelona! Este capítulo es todo tuyo 💗",
   "¡Espero que tengas provisiones, porque hay mucho por leer! 📜",
   "No todos los días se celebra el nacimiento de una leyenda. 🐉"
 ],
@@ -221,9 +220,9 @@ seccion:{
     "Toda gran historia merece un cierre bonito ✨",
     "Pero tranquila, que esta aventura no termina aquí ",
     "¡Las mejores historias nunca tienen un verdadero final!",
-    "Tres trolonas, una amistad y un montón de recuerdos 💗",
+    "Cuatro trolonas, una amistad y un montón de recuerdos 💗",
     "Que este nuevo capítulo te traiga cosas preciosas, Caro",
-    "Y recuerda, tiesona: todavía nos quedan mil aventuras por vivir🖤"
+    "Y recuerda, tiesona: todavía nos quedan mil aventuras por vivir 🖤"
   ]
  }}
 };

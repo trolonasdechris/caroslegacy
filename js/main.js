@@ -36,14 +36,36 @@ const ROM=['','I','II','III','IV','V','VI','VII','VIII','IX','X','XI','XII'];
  box.appendChild(end);
  box.addEventListener('click',e=>{const b=e.target.closest('[data-i]');if(!b)return;const r=b.getBoundingClientRect();sparks(r.left+r.width/2,r.top);openMemory(+b.dataset.i)})})();
 function openMemory(i){const r=D.recuerdos[i];show(`<p class="kick">Crónica N.º ${pad(i+1)} · Archivo de Basgiath</p><time class="date">${r.fecha}</time><h3>${r.titulo}</h3><p>${r.texto}</p>${mediaHTML(r.media)}${navBar(i,D.recuerdos.length)}`,openMemory);say('¡Una crónica más para el Archivo! ✨')}
-/* IV · Salón de los bardos: solo enlace externo a Spotify (sin reproductor propio) */
-$('#musicaTxt').textContent=D.musica.texto;
-$('#artistas').innerHTML=(D.musica.artistas||[]).map(a=>`<li>${a}</li>`).join('');
-$('#cover').innerHTML=(D.musica.portada?`<img loading="lazy" src="${D.musica.portada}" alt="Portada de la playlist">`:'<div class="ph1"><svg viewBox="0 0 24 24"><use href="#st"/></svg></div>')+'<figcaption>A little bit of you, a little bit of us, a whole lot of memories.</figcaption>';
-const sp=(D.musica.spotify||D.musica.spotifyEmbed||'').trim(),mt=sp.match(/(playlist|album|track|artist|show|episode)[\/:]([A-Za-z0-9]+)/);
-const url=mt?`https://open.spotify.com/${mt[1]}/${mt[2]}`:/^https?:\/\//.test(sp)?sp:'';
-const SPI='<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10.5"/><path d="M6 9.2c4-1.2 8-1 12 1M6.8 12.7c3.4-.9 6.6-.7 9.8 1M7.6 16c2.8-.6 5.4-.4 8 .8"/></svg>';
-$('#spotify').innerHTML=url?`<a class="spbtn" href="${url}" target="_blank" rel="noopener">${SPI}Escuchar tu banda sonora</a>`:`<span class="spbtn off" aria-disabled="true">${SPI}Escuchar la banda sonora</span><p class="nota">[Pega el enlace de tu playlist en js/data.js → musica.spotify]</p>`;
+/* IV · Salón de los bardos: reproductor integrado de Spotify */
+$('#musicaTxt').textContent = D.musica.texto;
+
+$('#artistas').innerHTML = (D.musica.artistas || [])
+  .map(a => `<li>${a}</li>`).join('');
+
+$('#cover').innerHTML = '<figcaption>A little bit of you, a little bit of us, a whole lot of memories.</figcaption>';
+
+const sp = (D.musica.spotify || D.musica.spotifyEmbed || '').trim();
+const mt = sp.match(/(?:playlist|album|track|artist|show|episode)\/([A-Za-z0-9]+)/);
+
+const url = mt
+  ? `https://open.spotify.com/embed/${sp.match(/(?:playlist|album|track|artist|show|episode)/)[0]}/${mt[1]}`
+  : /^https?:\/\//.test(sp) && sp.includes('open.spotify.com/')
+    ? sp.replace('open.spotify.com/', 'open.spotify.com/embed/')
+    : '';
+
+$('#spotify').innerHTML = url
+  ? `<div class="spotify-player">
+       <iframe
+         src="${url}"
+         width="100%"
+         height="352"
+         frameborder="0"
+         allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+         loading="lazy">
+       </iframe>
+     </div>`
+  : `<p class="nota">Pega el enlace de tu playlist en js/data.js → musica.spotify</p>`;
+
 /* V · Registro de mensajes: sobres lacrados y sin remitente; el autor y el texto solo se revelan al abrirlos */
 (function(){const grid=$('#msgGrid'),rd=$('#msgReader'),box=$('#msgs'),M=D.mensajes,read=new Set(),glyph=['st','drg','st'],tone=['pg','cb','bg'];
  const count=()=>`Sellos rotos: ${read.size} de ${M.length}`;
