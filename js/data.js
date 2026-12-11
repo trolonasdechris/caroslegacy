@@ -16,7 +16,7 @@ No te haces una idea de lo muchísimo que aprecio tu amistad y de cuánto te qui
 En fin, gracias por toditoooo mi pelona. Te deseo siempre lo mejor de lo mejoor y espero que pases un cumpleaños hermosísimo rodeada de las personitas que más quieres. Te mereces todo lo bonito que pueda ofrecerte la vida y por supuesto, muchos pelos para esa pelada JAJAJAJA tqmmm.
 
 Te mando un abrazote enorme y un besote en la coli. Te adoro muchísimooo, ¡feliz cumpleaños mi DTDTDT! <3`},
-  {de:"Campeta Treintona",color:"#3aa0e8",texto:`Mi caro tiesonaaa pelonette dt dt dt calienta pizzas🍕🩷
+  {de:"Campeta Treintona",color:"#66b2e9",texto:`Mi caro tiesonaaa pelonette dt dt dt calienta pizzas🍕🩷
 
 no sabes lo feliz que me hace poder escribirte esto y tener la oportunidad de recordarte lo muchísimo que te quiero y de lo importante que sos para mí.
 Quien diría que allá por 2023, en un stream de Christopher y jugando fortnite iba a conocerte, en ese momento éramos chicas que coincidían en el juego, en el chat o solo por estar viendo el stream. Nos encontrábamos una y otra vez, hasta que empezamos a hablar, a jugar más seguidos juntas y compartíamos ese amor tan grande por Chris AJSJJA, y de a poquito sin darnos cuenta empezamos a formar parte de la vida de la otra☝🏻
@@ -48,18 +48,17 @@ Te deseo un bonito día, no solo hoy si no toda la vida porque mereces muchas co
 
 Espero poder seguir compartiendo ese amor por la lectura y los dragones contigo, que esperemos un día tener uno para quemar a todos, digo volar (algo que cumpliremos en nuestros sueños más locos), al igual que sigamos compartiendo esos momentos para despejarnos de todo (estresarnos más) y jugar.
 
-Graciaas Caro por ser tú y que sigamos viviendo más cosas juntaas, guardando más recuerdos, compartiendo más risas y esperemos un día poder conocernos las 4 y seguir haciendo locuras sisis, Te quiero un montón. 🩷🩷`}],
+Graciaas Caro por ser tú y que sigamos viviendo más cosas juntaas, guardando más recuerdos, compartiendo más risas y esperemos un día poder conocernos las 4 y seguir haciendo locuras sisis, Te quiero un montón. 🩷🩷`},
+   {de:"Tu Pelon",color:"#89cd9a",texto:`Otro año más sin entenderle al SAT y con más articulaciones que comienzan a hacer ruidos extraños. Si hace años me hubieran dicho que conocería a una persona tan especial jugando a un juego de cubos probablemente habría pensaría que suena absurdo. No sé si fueron mis chistes rancios, mi cabellera de ensueño, o mi increíble racha de victorias en Bedwars lo que te atrapó, pero aquí estamos 11 meses después escribiendo una historia que espero no tenga fin. No sabes lo afortunado que me considero de tenerte a mi lado y saber que cuento contigo para lo que sea. Espero que este 2027 que se avecina nos permita compartir más tiempo juntos (mis planes de secuestro aún necesitan tiempo para madurar) y cumplir más planes descabellados.
+
+Con cariño, tu pelón 👨‍🦲`}],
  // RECUERDOS:
  recuerdos:[
-  {fecha:"2023",titulo:"Donde todo comenzó",texto:`Todo empezó en San Valentín, cuando Zelev hizo un stream en Twitch y se animó a jugar Fort con nosotras, las del chatsito. Poco a poco se fueron dando más partidas y, sin darnos cuenta, empezamos a compartir un montón de risas, bromas y momentos juntas.
-Fue el año de tu famosa «pizza», de cuando nació la tripleta y de momentos muy especiales, como cuando conociste a Christopher. También hubo muchísimas partidas que hoy recordamos con nostalgia y que seguro nos sacan una sonrisa cada vez que las vemos.
-Quién diría que todo empezaría con unas partidas de Fort y terminaríamos teniendo tantos recuerdos juntas.🖤`,media:[{tipo:"video",src:"assets/videos/2023.mp4",poster:"assets/images/Portada2023.png"}]},
-  {fecha:"2024",titulo:"Y la historia creció",texto:`Si en 2023 todo empezó, en 2024 nuestra historia siguió creciendo con muchas más partidas, nuevas ocurrencias y personas que se fueron sumando. Seguimos jugando con Zelev, probando creativos y también conocimos a Jona y Paco, que sin duda se convirtieron en personas importantes para nosotras y con quienes compartimos un montón de juegos y buenos momentos.
-Y obvio no podemos olvidarnos del reto de Zelev de saltar y caer en la tirolesa, que fue de las mejores cosas de ese año JAJAJA. Lo intentamos MIL VECES y hasta subimos nuestro video a Twitter (ENCIMA EL DE CON LOS MICS PRENDIDOS). Y cuando vimos que Chris lo había visto y nos respondió, NOOO, NOS VOLVIMOS LOCAS JAJAJA.
-Otro año más de juegos, risas y personas que hicieron crecer esta historia.🖤`,media:[{tipo:"video",src:"assets/videos/2024.mp4",poster:"assets/images/Portada2024.png"}]},
-  {fecha:"2025",titulo:"[Ejemplo]",texto:"Texto editable.",media:[]},
+  {fecha:"2023",titulo:"Donde todo comenzó",texto:`Todo empezó en San Valentín del 2023, cuando Zelev hizo stream y se animó a jugar Fort con nosotras. Desde ahí empezaron las partidas, las bromas y las risas. Fue el año de tu famosa «pizza tiesa», de la tripleta y de momentos muy especiales, como cuando conociste a Chris en la UCT. Quién diría que unas simples partidas terminarían convirtiéndose en tantos recuerdos que hoy seguimos guardando con mucho cariño. Por eso, te dejamos un pequeño recap de todo lo que vivimos ese año para volver a recordarlo juntas. 🖤`,media:[{tipo:"video",src:"assets/videos/2023.mp4",poster:"assets/images/Portada2023.png"}]},
+  {fecha:"2024",titulo:"Y la historia creció",texto:`Si en 2023 todo empezó, en 2024 tuvimos todavía más partidas, ocurrencias y anécdotas para el recuerdo. Seguimos jugando con Zelev, probando creativos, nos empezamos a llevar mucho más con Jona y también conocimos a Paco, que se fue sumando a nuestras locuras. Y OBVIO, no podemos dejar pasar el famoso reto de Zelev de saltar y caer en la tirolesa JAJAJA que lo intentamos miles de veces hasta que terminamos subiendo nuestro video a Twitter (EL DE LOS MICS PRENDIDOS 😭). Y como si eso fuera poco, Chris lo vio y nos respondió JAJAJA. En fin, 2024 nos dejó demasiadas anécdotas y aquí te dejamos un pequeño recap para volver a reírnos de todas ellas. 🖤`,media:[{tipo:"video",src:"assets/videos/2024.mp4",poster:"assets/images/Portada2024.png"}]},
+  {fecha:"2025",titulo:"Más juegos, más risas",texto:"Y en 2025 seguimos probando más juegos, haciendo nuevas locuras y, obvio acumulando muchas más risas. Porque si algo esperamos es que nunca nos falten tus ocurrencias, tus risas y esos momentos en los que nos haces reír por cualquier cosa JAJAJA. Y como siempre, te dejamos un pequeño recap de todo lo que vivimos ese año para volver a reírnos juntas. 🖤",media:[{tipo:"video",src:"assets/videos/2025.mp4",poster:"assets/images/Portada2025.png"}]},
   {fecha:"2026",titulo:"[Ejemplo]",texto:"Texto editable.",media:[]}],
- musica:{texto:"Por otro lado, la música también fue una de las cositas que nos unió. Siempre tenemos presentes a CNCO y ahora acompañamos a Chris en su etapa como solista. Pero, en sí, hay tantas canciones que nos traen recuerdos que quisimos juntar algunas de nuestras favoritas y otras que, simplemente, nos hacen acordar a ti. Esperamos te guste tiesona! ",
+ musica:{texto:"Por otro lado, la música también es una de las cositas que tanto nos une. Siempre tenemos presentes a los CNCO y ahora acompañamos a Chri en su etapa como solista. Pero, en sí, hay tantas canciones que nos traen recuerdos que quisimos juntar algunas de nuestras favoritas y otras que, simplemente, nos hacen acordar a ti. Esperamos te guste tiesona calienta pizzas! ",
   // ENLACE DE SPOTIFY.
   spotify:"https://open.spotify.com/playlist/4vflKBhQppM7HMllzkRjJv?si=b8e544712385406e&pt=a59324f3655cd3d7a67b063b29413342",portada:"assets/dibujo/DibujoYane.jpeg"},
  // MENSAJES 
@@ -95,7 +94,7 @@ Disfruta mucho tu día🎂✨`},
    {de:"J.",tipo:"video",src:"assets/videos/SaludoJ.mp4"},
 ],
 
-mensajeJunto:"No podía faltar un pequeño recopilatorio de todo lo que hemos compartido contigo. Entre risas, ocurrencias y recuerdos que guardamos con muchísimo cariño, quisimos juntar un pedacito de todo lo vivido. Gracias por cada momento y por todas las anécdotas que todavía nos quedan por contar. Esperamos que al verlo sonrías tanto como nosotras al recordar cada uno de estos momentos. ",
+mensajeJunto:"No podía faltar un pequeño recopilatorio de todoooo lo que hemos compartido contigo. Entre risas, ocurrencias y recuerdos que guardamos con muchísimo cariño, quisimos juntar un pedacito de todo lo vivido. Gracias por cada momento y por todas las anécdotas que todavía nos quedan por contar. Esperamos que al verlo sonrías tanto como nosotras al recordar cada uno de estos momentos. ",
 video:{poster:"",src:""}, // ej: src:"assets/videos/recap.mp4", poster:"assets/images/portada.jpg"
 felicitacion:"Por último, Caro, si algo tenemos claro es que la vida es mucho más bonita desde que coincidimos contigo. Ojalá este nuevo capítulo te regale tantas alegrías como las que tú nos has dado. Esperamos que te haya gustado esta pequeña sorpresa que preparamos con mucho cariño para ti. ¡Felices 23! Te amamos muchísimooo y que esta historia siga teniendo muchísimos capítulos más. ",
  // CRÓNICAS: dragón que sobrevuela la línea de tiempo y esconde una sorpresa (js/cronicas.js)
@@ -178,8 +177,8 @@ pistas:[
 seccion:{
   cartas:[
     "¡Rompe los sellos de los sobres! 💌",
-    "Tres cartas, tres pedacitos de cariño para ti 💗",
-    "¡Los mensajes de tus trolonas te esperan!",
+    "Cuatro cartas, cuatro pedacitos de cariño para ti 💗",
+    "¡Los mensajes de tus trolonas y tu pelón te esperan!",
     "Abre cada sobre, pelona 👀",
     "Advertencia: podrías ponerte sentimental jeje",
     "Hay cositas que queríamos decirte desde hace tiempo 🫶",

@@ -63,10 +63,151 @@ button{font-family:inherit}:focus-visible{outline:2px solid var(--gold);outline-
 .admit.rv.in{transform:rotate(1.6deg)}
 .stamp{display:inline-block;margin:0 0 14px;padding:4px 12px 2px;border:2px double var(--burg);color:var(--burg);font:400 1.2rem 'Bebas Neue';letter-spacing:.26em;transform:rotate(-3deg)}
 #frase{font:italic 500 1.32rem/1.5 'IM Fell English',serif;margin:0 0 14px}.ded{font-weight:700;margin:0 0 20px;letter-spacing:.04em}
+/* Ajustes para móviles · Ingreso */
+@media(max-width:768px){
+
+    .hero{
+        min-height:100svh;
+        min-height:100dvh;
+        align-items:center;
+        overflow:hidden;
+    }
+
+    .hero-grid{
+        grid-template-columns:1fr;
+        gap:28px;
+        align-items:center;
+        padding:110px 22px 45px;
+        width:100%;
+        box-sizing:border-box;
+    }
+
+    .hero h1{
+        text-align:center;
+    }
+
+    .ch{
+        font-size:1.15rem;
+        letter-spacing:.35em;
+    }
+
+    .tt{
+        font-size:clamp(4rem,17vw,7rem);
+        line-height:.88;
+        letter-spacing:0;
+    }
+
+    .hero h2{
+        font-size:1.65rem;
+        margin-top:16px;
+        text-align:center;
+    }
+
+    .lore{
+        font-size:1.08rem;
+        line-height:1.5;
+        text-align:center;
+        margin:12px auto 0;
+        max-width:28em;
+    }
+
+    .admit{
+        justify-self:center;
+        width:100%;
+        max-width:390px;
+        box-sizing:border-box;
+        padding:28px 25px 42px;
+        transform:rotate(0.5deg);
+    }
+
+    .admit.rv.in{
+        transform:rotate(0.5deg);
+    }
+
+    .stamp{
+        font-size:1.05rem;
+        margin-bottom:12px;
+    }
+
+    #frase{
+        font-size:1.2rem;
+        line-height:1.5;
+    }
+
+    .ded{
+        font-size:.95rem;
+        margin-bottom:14px;
+    }
+
+    .scene svg{
+        width:100%;
+        height:100%;
+    }
+}
+
+/* Pantallas pequeñas */
+@media(max-width:380px){
+
+    .hero-grid{
+        padding:95px 18px 30px;
+        gap:22px;
+    }
+
+    .tt{
+        font-size:17vw;
+    }
+
+    .admit{
+        padding:24px 20px 36px;
+    }
+
+    #frase{
+        font-size:1.1rem;
+    }
+}
+
 /* II · Correspondencia */
-#sobres{display:flex;flex-wrap:wrap;justify-content:center;gap:clamp(30px,4.4vw,84px);align-items:flex-start;position:relative;z-index:2;width:100%;max-width:1200px;margin:0 auto}
-.env{position:relative;width:min(310px,80vw);height:196px;border:0;padding:0;cursor:pointer;color:var(--ink);background:var(--noise),linear-gradient(160deg,#dcc088,#b98f48);box-shadow:0 24px 40px #000c,inset 0 0 40px #7a5a2288;transform:rotate(var(--rot,0));transition:transform .5s cubic-bezier(.2,.8,.2,1)}
-.env:nth-child(1){--rot:-3deg}.env:nth-child(2){--rot:2deg;margin-top:60px}.env:nth-child(3){--rot:-1.5deg;margin-top:24px}
+#sobres{
+    display:grid;
+    grid-template-columns:repeat(4,minmax(0,1fr));
+    justify-content:center;
+    justify-items:center;
+    align-items:center;
+    gap:clamp(16px,3vw,50px);
+    position:relative;
+    z-index:2;
+    width:100%;
+    max-width:1400px;
+    margin:0 auto;
+}
+
+.env{
+    position:relative;
+    width:100%;
+    max-width:310px;
+    height:196px;
+    border:0;
+    padding:0;
+    margin-top:0 !important;
+    cursor:pointer;
+    color:var(--ink);
+    background:var(--noise),linear-gradient(160deg,#dcc088,#b98f48);
+    box-shadow:0 24px 40px #000c,inset 0 0 40px #7a5a2288;
+    transform:rotate(var(--rot,0));
+    transition:transform .5s cubic-bezier(.2,.8,.2,1);
+}
+
+.env:nth-child(1){--rot:-3deg}
+.env:nth-child(2){--rot:2deg}
+.env:nth-child(3){--rot:-1.5deg}
+.env:nth-child(4){--rot:2deg}
+
+@media(max-width:768px){
+    #sobres{
+        grid-template-columns:repeat(2,minmax(0,310px));
+        gap:30px 20px;
+    }
+}
 .env::before{content:"";position:absolute;inset:0;background:linear-gradient(to top right,#0000 calc(50% - .7px),#1c130b55 50%,#0000 calc(50% + .7px)) left bottom/50% 60% no-repeat,linear-gradient(to top left,#0000 calc(50% - .7px),#1c130b55 50%,#0000 calc(50% + .7px)) right bottom/50% 60% no-repeat}
 .env:hover{transform:rotate(0) translateY(-10px) scale(1.03)}
 .ef{position:absolute;inset:0;clip-path:polygon(0 0,100% 0,50% 62%);background:var(--noise),linear-gradient(#c9a35a,#a47a38);transform-origin:top;transition:transform .5s}.env:hover .ef{transform:perspective(500px) rotateX(16deg)}
