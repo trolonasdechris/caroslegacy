@@ -1,20 +1,115 @@
-# Chapter 23:A Hoard of Memories — edición Basgiath
-Cómo iniciarlo: abre `index.html`, o sube la carpeta a GitHub Pages (Settings → Pages → rama main, raíz). Todo usa rutas relativas y no necesita backend.
+# ✧ CARO'S LEGACY ✧
 
-**Todo el contenido se edita en `js/data.js`** (cartas, recuerdos, mensajes, playlist, video, cápsula, frases de Zelev).
-- Recuerdos: `media:[{tipo:"imagen",src:"assets/images/a.jpg"},{tipo:"video",src:"assets/videos/b.mp4",poster:"assets/images/b.jpg"}]`
-- Spotify: `musica.spotify` (cualquier enlace de Compartir). Es solo un botón externo; no hay reproductor propio.
-- Portada de la playlist: `musica.portada`. Video final: `video.src` / `video.poster`.
-- La estrella roja de las crónicas (cámara de Chimuelo) fue retirada; el contenido sigue en `DATA.capsula` y `js/dragon.js` queda inactivo. Para volver a ponerla, añade `<button id="secretStar">` dentro de `#constel`.
-Estructura: `css/styles.css` (identidad visual), `js/main.js` (secciones), `js/extras.js` (escenas SVG, documentos, Zelev), `js/zorrito.js`, `js/dragon.js` (Chimuelo), `js/cronicas.js` (dragón volador y sorpresa).
+¡Bienvenidx a **Caro's Legacy**! 
 
-## Mensajes (sección V)
-Se muestran como sobres lacrados sin remitente; el autor y el texto solo aparecen al romper el sello. Agrega o quita mensajes en `DATA.mensajes` (`{de, texto}`): la cuadrícula se ajusta sola (5 por fila en computadora, 3 en tableta, 2 en móvil).
+Esta página fue creada con mucho cariño para celebrar los **23 años de
+Caro** y reunir en un solo lugar algunos de los recuerdos, mensajes,
+canciones y momentos que forman parte de nuestra amistad.
 
-## Dragón secreto en las crónicas (sección III)
-El dragón solo aparece y vuela mientras la sección «Crónicas del Archivo» está en pantalla (al salir desaparece; al volver reaparece). Al hacer clic se abre el dibujo; se puede cerrar y repetir tantas veces como se quiera.
-Todo se configura en `js/data.js → DATA.cronicas`:
-- `dragon.src`: PNG del dragón (vista cenital, fondo transparente). Ahora: `assets/dragon/dragon-volando.png`. Para cambiarlo, reemplaza el archivo o la ruta.
-- `sorpresa.dibujo`: **dibujo original**. Guárdalo como `assets/dibujo/dibujo-caro.png` (o cambia la ruta, acepta png/jpg/webp). Mientras no exista, se muestra `assets/dibujo/provisional.svg` (marcado como "IMAGEN PROVISIONAL").
-- `sorpresa.autora`, `rotulo`, `titulo`, `texto`, `cerrar`: textos de la ventana de sorpresa.
-El dibujo no se carga ni se muestra hasta que Caro hace clic en el dragón.
+La página está inspirada en el universo de *Fourth Wing* y el Colegio de
+Guerra de Basgiath. Por eso, el cumpleaños se presenta como una pequeña
+aventura: Caro recibe su carta de admisión y puede recorrer distintos
+capítulos de su propia historia, acompañada de estrellas, dragones y
+recuerdos.
+
+Todo esto es una sorpresa preparada por **tus tres trolonas**. ♡
+
+------------------------------------------------------------------------
+
+## ¿Qué encontrarás en la página?
+
+### I. Ingreso a Basgiath
+
+Es la portada de la sorpresa. Aquí celebramos los 23 años de Caro con
+una carta de admisión especial y una invitación a comenzar el recorrido:
+**«Cruzar el Parapeto»**.
+
+### II. Correspondencia
+
+Un espacio con cuatro cartas de su escuadrón. Cada una está
+representada por un sobre que se puede abrir para descubrir lo que tiene
+dentro.
+
+### III. Crónicas y recuerdos
+
+Un pequeño archivo de nuestra historia. Aquí reunimos recuerdos y
+acontecimientos de los años que hemos compartido, como si fueran
+crónicas guardadas en Basgiath.
+
+### IV. Salón de los bardos
+
+La banda sonora de esta aventura. Encontrarás canciones y artistas que
+nos recuerdan a Caro, además de un espacio para escuchar la música
+mediante Spotify.
+
+### V. Registro de mensajes
+
+Una colección de mensajes sorpresa. Cada mensaje está guardado en un
+sobre: al abrirlo podrás leer lo que alguien quiso dedicarle a Caro y
+descubrir quién lo escribió.
+
+### VI. Último capítulo
+
+El cierre de este recorrido. Aquí encontrarás un mensaje de parte de
+nosotras, un video con recuerdos y una última felicitación para celebrar
+este nuevo año de su vida.
+
+------------------------------------------------------------------------
+
+## Personajes y detalles especiales
+
+-   **Zelev, el zorrito:** acompaña el recorrido y puede mostrar frases,
+    pistas o pequeñas sorpresas al interactuar con él.
+-   **Dragones y estrellas:** forman parte de la ambientación inspirada
+    en Basgiath.
+-   **Sobres y cartas:** esconden mensajes que se descubren al
+    interactuar con ellos.
+-   **Música y video:** ayudan a recordar momentos y darle un toque más
+    personal a la celebración.
+
+------------------------------------------------------------------------
+
+## ¿Cómo recorrerla?
+
+1.  Abre la página en tu navegador.
+2.  Comienza desde la portada y pulsa **«Cruzar el Parapeto»**.
+3.  Usa el índice de la parte superior para ir directamente a cada
+    capítulo.
+4.  Abre los sobres, explora los recuerdos e interactúa con Zelev.
+5.  No te saltes el 3er capítulo: ¡también hay una sorpresa
+    esperando!
+
+Puedes recorrerla con calma y volver a cualquier sección cuando quieras.
+
+------------------------------------------------------------------------
+
+## Archivos del proyecto
+
+La página está organizada en archivos HTML, CSS y JavaScript:
+
+-   `index.html`: contiene la estructura de la página y sus seis
+    capítulos.
+-   `css/styles.css`: contiene los estilos, colores, tipografías y
+    diseño visual.
+-   `js/data.js`: reúne el contenido que se muestra en la página, como
+    textos, cartas, recuerdos, mensajes y datos de música.
+-   `js/zorrito.js`: controla las interacciones de Zelev, el zorrito.
+-   `js/dragon.js`: contiene las interacciones relacionadas con los
+    dragones.
+-   `js/main.js`: gestiona las funciones principales de la página.
+-   `js/extras.js`: contiene funciones e interacciones adicionales.
+-   `js/cronicas.js`: gestiona elementos relacionados con las crónicas y
+    los recuerdos.
+
+También se utilizan tipografías de Google Fonts y un reproductor o
+contenido de Spotify.
+
+------------------------------------------------------------------------
+
+## Un último detalle
+
+Esta página no es solo una felicitación: es una pequeña colección de
+momentos, bromas, canciones y palabras que queremos compartir con Caro.
+Cada capítulo fue pensado para recordar lo especial que es y lo
+bonito que es tenerla en nuestras vidas.
+
