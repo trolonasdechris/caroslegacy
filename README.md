@@ -12,7 +12,7 @@ aventura: Caro recibe su carta de admisión y puede recorrer distintos
 capítulos de su propia historia, acompañada de estrellas, dragones y
 recuerdos.
 
-Todo esto es una sorpresa preparada por **tus tres trolonas**. ♡
+Todo esto es una sorpresa preparada por **sus tres trolonas**. ♡
 
 ------------------------------------------------------------------------
 
