@@ -144,7 +144,7 @@ cronicas:{
 frases:[
   "Soy Zelev, te acompañaré por los pasillos de Basgiath 🦊",
   "¡Caro, estas crónicas se escribieron para ti!",
-  "¡Psst! Hay tres cartas selladas esperándote 🗣️",
+  "¡Psst! Hay cuatro cartas selladas esperándote 🗣️",
   "¿Ya leíste todas las crónicas del Archivo?👀",
   "No te vayas sin pasar por el Salón de los bardos 🎧",
   "Tengo una sorpresa escondida para ti",
